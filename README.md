@@ -136,6 +136,31 @@ The hybrid reranker delivered significant improvements (+50% average relevance s
 
 The system successfully handles both broad conceptual questions ("What is machine safety?") and highly specific technical queries ("ISO 13849-1 PLd requirements"), making it practical for real industrial safety applications.
 
+## AI Usage Disclosure
+
+**AI was used to assist in the development of this RAG system in the following ways:**
+
+1. **Code Structure & Architecture**: AI helped design the modular architecture with separate components for ingestion, search, answer generation, and evaluation.
+
+2. **Implementation Details**: AI assisted with:
+
+   - SQLite database schema design and FTS5 integration
+   - Hybrid reranking algorithm combining vector and BM25 scores
+   - Answer extraction logic with confidence thresholding
+   - Error handling and fallback mechanisms
+
+3. **Documentation**: AI helped write the README, code comments, and evaluation framework.
+
+4. **Debugging**: AI assisted with dependency resolution (sentence-transformers compatibility issues) and provided the simplified TF-IDF fallback option.
+
+**What was NOT AI-generated:**
+
+- The core algorithmic decisions (hybrid weighting, chunking strategy, evaluation metrics)
+- The specific test questions and expected keywords for evaluation
+- The analysis of results and insights about industrial safety document characteristics
+
+The AI served as a coding assistant and documentation helper, but the system design, evaluation approach, and domain insights were human-driven.
+
 ## Project Structure
 
 ```
